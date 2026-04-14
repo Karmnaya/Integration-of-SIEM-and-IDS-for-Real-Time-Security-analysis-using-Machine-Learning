@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	x509
+#open	2025-11-24-13-55-26
+#fields	ts	id	certificate.version	certificate.serial	certificate.subject	certificate.issuer	certificate.not_valid_before	certificate.not_valid_after	certificate.key_alg	certificate.sig_alg	certificate.key_type	certificate.key_length	certificate.exponent	certificate.curve	san.dns	san.uri	san.email	san.ip	basic_constraints.ca	basic_constraints.path_len
+#types	time	string	count	string	string	string	time	time	string	string	string	count	string	string	vector[string]	vector[string]	vector[string]	vector[addr]	bool	count
+1763972726.968811	FDmA7C2CiA1shwRzc2	3	054108513E447C62F38B678E31F3C9A28E41	CN=content-signature-2.cdn.mozilla.net	CN=R12,O=Let's Encrypt,C=US	1759743971.000000	1767519970.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	content-signature-2.cdn.mozilla.net	-	-	-	F	-
+1763972808.670273	FQJtBV3rVdCuCGASkd	3	02F184DAF8125379E11808A7043CF6F4	CN=incoming.telemetry.mozilla.org,O=Mozilla Corporation,L=San Francisco,ST=California,C=US	CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1,O=DigiCert Inc,C=US	1762194600.000000	1795112999.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	incoming.telemetry.mozilla.org	-	-	-	F	-
+#close	2025-11-24-14-35-52

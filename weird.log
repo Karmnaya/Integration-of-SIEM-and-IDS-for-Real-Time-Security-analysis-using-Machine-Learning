@@ -1,0 +1,27 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-01-01-13-03-29
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1767252809.976107	C02PgF3eInirwBusC7	172.20.10.5	64226	172.64.155.209	443	bad_TCP_checksum	-	F	zeek	TCP
+1767252810.026725	C02PgF3eInirwBusC7	172.20.10.5	64226	172.64.155.209	443	TCP_ack_underflow_or_misorder	-	F	zeek	TCP
+1767252810.681498	CWNA0d1grMGK5HZnd7	172.20.10.5	61753	212.93.107.5	15642	TCP_seq_underflow_or_misorder	-	F	zeek	TCP
+1767252845.693971	CJWtSlwOxocd4zJKb	37.228.253.68	3	172.20.10.5	3	bad_ICMP_checksum	-	F	zeek	ICMP
+1767252852.847051	CsQeSG1LiTJsfjJt8g	197.188.168.152	3	172.20.10.5	13	bad_ICMP_checksum	-	F	zeek	ICMP
+1767252973.531101	CqYK0L1zUdYnMA883	172.20.10.3	33000	172.20.10.1	53	bad_UDP_checksum	-	F	zeek	UDP
+1767253034.593369	CyOAbf4Ptc2vFyaH95	172.20.10.5	64096	23.223.245.44	443	window_recision	-	F	zeek	-
+1767253035.151141	CGHYSC1UPZAZRaDa43	172.20.10.5	53795	23.58.95.83	443	truncated_tcp_payload	-	F	zeek	TCP
+1767253036.305914	CpjnVF23YDxRC3BAPg	172.20.10.5	63680	23.58.95.83	443	truncated_tcp_payload	-	F	zeek	TCP
+1767253062.846367	CBhZQZ1evK8qxqvWR4	172.20.10.5	63724	23.211.137.104	80	truncated_tcp_payload	-	F	zeek	TCP
+1767253062.860677	C3fsFu3OeeCDUcSz0b	172.20.10.5	63723	23.211.137.25	80	truncated_tcp_payload	-	F	zeek	TCP
+1767253063.016149	CJr3JH2LxvG1DAYP39	172.20.10.5	63721	23.211.137.104	80	truncated_tcp_payload	-	F	zeek	TCP
+1767253093.519366	C67Ki5TM5xwXqnApe	172.20.10.3	40958	185.125.190.97	80	bad_TCP_checksum	-	F	zeek	TCP
+1767253093.736139	C67Ki5TM5xwXqnApe	172.20.10.3	40958	185.125.190.97	80	active_connection_reuse	-	F	zeek	TCP
+1767253102.594164	CBhZQZ1evK8qxqvWR4	172.20.10.5	63724	23.211.137.104	80	window_recision	-	F	zeek	-
+1767253109.192494	CwVBQ81uZy70AWJ2T2	172.20.10.5	63722	23.211.137.25	80	window_recision	-	F	zeek	-
+1767253258.427267	CP0fNFkCoPoIAYaUd	103.175.62.208	3	172.20.10.5	3	bad_ICMP_checksum	-	F	zeek	ICMP
+1767253274.714580	CyLEoE2Z4sy9nHg0ad	172.20.10.5	56398	104.18.32.47	443	truncated_tcp_payload	-	F	zeek	TCP
+#close	2026-01-01-13-12-02

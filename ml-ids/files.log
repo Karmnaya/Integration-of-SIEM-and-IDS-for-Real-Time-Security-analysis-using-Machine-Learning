@@ -1,0 +1,16 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-01-01-13-04-43
+#fields	ts	fuid	tx_hosts	rx_hosts	conn_uids	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	set[addr]	set[addr]	set[string]	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1767252883.661200	FYmoDh2jUARmjmuWVe	195.154.172.179	172.20.10.5	CYRCnj4emwqUpcqZpg	HTTP	0	(empty)	text/plain	-	0.000000	-	F	15	-	0	0	F	-	-	-	-	-	-	-
+1767252968.675001	Fcc6nM2ic9x1AI6yg5	195.154.172.179	172.20.10.5	CZLJrF3MS63s69yzz2	HTTP	0	(empty)	text/plain	-	0.000000	-	F	15	-	0	0	F	-	-	-	-	-	-	-
+1767253049.730750	FCywma3O1B5JVcXLpi	195.154.172.179	172.20.10.5	ChTeoa1LUNXJE29kAg	HTTP	0	(empty)	text/plain	-	0.000000	-	F	15	-	0	0	F	-	-	-	-	-	-	-
+1767253168.789720	F7VeSa1XcpgsdHbQZ	195.154.172.179	172.20.10.5	CeDD5C1zUOHuLqN9	HTTP	0	(empty)	text/plain	-	0.000000	-	F	15	-	0	0	F	-	-	-	-	-	-	-
+1767253252.767662	Ft1i4B23t3vphOoW5	195.154.172.179	172.20.10.5	CgdY673g1ZxdiajWU6	HTTP	0	(empty)	text/plain	-	0.000000	-	F	15	-	0	0	F	-	-	-	-	-	-	-
+1767253062.157741	F7pRY44HLMsiu9V9R	23.211.137.25	172.20.10.5	CwVBQ81uZy70AWJ2T2	HTTP	0	(empty)	-	-	62.885265	-	F	166068	3953212676	1511663151	0	T	-	-	-	-	-	-	-
+1767253062.166454	FXm0yW3uCayIqjNAB3	23.211.137.104	172.20.10.5	CBhZQZ1evK8qxqvWR4	HTTP	0	(empty)	-	-	50.029263	-	F	152810	533761740	435315914	0	T	-	-	-	-	-	-	-
+#close	2026-01-01-13-12-02

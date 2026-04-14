@@ -1,0 +1,41 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ssl
+#open	2026-01-01-13-04-21
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	cipher	curve	server_name	resumed	last_alert	next_protocol	established	cert_chain_fuids	client_cert_chain_fuids	subject	issuer	client_subject	client_issuer
+#types	time	string	addr	port	addr	port	string	string	string	string	bool	string	string	bool	vector[string]	vector[string]	string	string	string	string
+1767252855.665218	C7uoMs3QQsZKKHFUhi	172.20.10.5	61848	100.25.36.237	443	TLSv12	TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256	-	ledger.bt.co	F	-	h2	F	-	-	-	-	-	-
+1767252855.416153	CQZ4lm4ujjDBr0KFph	172.20.10.5	61847	52.200.111.121	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767252917.253343	Cccqqd36NwYgSTZh21	172.20.10.5	61949	100.27.137.195	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767252916.984318	CtOCHl4hyGGtt1dCdd	172.20.10.5	61948	100.25.36.237	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767252979.661104	CLiAS54jqZQu4SHTO6	172.20.10.5	62054	107.21.93.164	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253024.182130	CNSf3E4BAHZ9PeeeWh	172.20.10.5	62114	52.168.117.169	443	-	-	-	v10.events.data.microsoft.com	F	-	-	F	-	-	-	-	-	-
+1767253031.952125	Clh82qyPfxm0sLoP1	172.20.10.5	62135	150.171.27.12	443	TLSv13	TLS_AES_256_GCM_SHA384	secp384r1	api.msn.com	T	-	-	T	-	-	-	-	-	-
+1767253032.375100	ChdXKB1GXQjEcoDJ2c	172.20.10.5	62136	23.58.120.171	443	TLSv13	TLS_AES_256_GCM_SHA384	x25519	assets.msn.com	T	-	-	T	-	-	-	-	-	-
+1767253033.959713	CeliqZ1zR3eXoD9Msk	172.20.10.5	62137	23.57.76.11	443	TLSv13	TLS_AES_256_GCM_SHA384	x25519	windows.msn.com	T	-	-	T	-	-	-	-	-	-
+1767252979.424529	CJYD2d1L8CiXedIA5a	172.20.10.5	62053	52.200.111.121	443	TLSv12	TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256	-	ledger.bt.co	F	-	h2	F	-	-	-	-	-	-
+1767253043.712088	CIAPLh0Ea3yf3Pqtc	172.20.10.5	63688	3.223.21.56	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253059.197694	Cv7VGz3paLjRs1PBgi	172.20.10.5	63718	52.168.117.169	443	-	-	-	v10.events.data.microsoft.com	F	-	-	F	-	-	-	-	-	-
+1767253059.309273	CaFtyF4di2jdasKZrl	172.20.10.5	63719	20.189.173.14	443	TLSv13	TLS_AES_256_GCM_SHA384	secp384r1	mobile.events.data.microsoft.com	F	-	-	F	-	-	-	-	-	-
+1767253043.456694	Cn0MUO2Q4LjEpbWX74	172.20.10.5	63687	34.233.11.71	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253129.441021	CPguo84sCsxnixwVUk	172.20.10.5	63841	52.185.211.133	443	-	-	-	settings-win.data.microsoft.com	F	-	-	F	-	-	-	-	-	-
+1767252855.908270	Cdqfji3Z5X7Myt2dw8	172.20.10.5	61849	100.27.137.195	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253104.768007	ClPOs415JlCVO2BYph	172.20.10.5	63794	34.233.11.71	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253171.064772	C85XAc10X9DExdGaU1	172.20.10.5	63909	98.88.63.157	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767252917.497022	CjC4eV3EP3mFiuxQyh	172.20.10.5	61950	52.200.111.121	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253170.803568	CNWbzl1JuTQuEHLwve	172.20.10.5	63907	34.233.11.71	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253236.498152	CyvHeudeaRTwuNI9	172.20.10.5	64018	100.27.137.195	443	TLSv12	TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256	-	ledger.bt.co	F	-	h2	F	-	-	-	-	-	-
+1767253261.732466	CkPePu2n1Xgfulj6Zb	172.20.10.5	60624	20.42.73.30	443	-	-	-	v10.events.data.microsoft.com	F	-	-	F	-	-	-	-	-	-
+1767252979.920682	CZYR822HqzCvQaePHj	172.20.10.5	62055	52.45.159.71	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253236.244123	Cu5T6G19KGkNWH4C35	172.20.10.5	64017	107.22.47.242	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253298.023155	CXgM6E3BXDY8K7R6Hd	172.20.10.5	64035	100.25.36.237	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253105.067003	CQT1dk1GpSEF6QxCrg	172.20.10.5	63795	3.223.21.56	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253171.294881	CD2CBE4Tz1Xc9Fqpug	172.20.10.5	63910	3.223.21.56	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253297.768374	C1ZkMB4iOnt1zCAsyg	172.20.10.5	64034	35.169.111.53	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253236.729338	C5Gi201iRDhLnSf74k	172.20.10.5	64019	98.88.63.157	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253043.977451	C4HNWTp3FCmM0cYq9	172.20.10.5	63690	100.27.137.195	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253105.319090	CWE1On1z50ikIIc4r8	172.20.10.5	63796	100.27.137.195	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+1767253298.272640	CKymJv2qCXvZXDiTm5	172.20.10.5	64036	107.21.93.164	443	-	-	-	ledger.bt.co	F	-	-	F	-	-	-	-	-	-
+#close	2026-01-01-13-12-02
